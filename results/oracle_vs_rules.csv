@@ -1,0 +1,10 @@
+method,exact winner %,good pick %,points lost
+Oracle: SVM,29.52,50.62,3.35
+Oracle: Logistic Regression,34.21,52.69,3.48
+Oracle: ANN,31.86,47.45,3.6
+Oracle: Random Forest,31.31,49.52,3.89
+Rule: best on average,24.83,46.9,3.95
+Oracle: KNN,28.97,44.55,4.61
+Oracle: Naive Bayes,30.34,44.55,5.48
+Oracle: Decision Tree,21.79,36.0,5.58
+Rule: random guess,12.14,26.07,7.84

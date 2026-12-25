@@ -1,0 +1,31 @@
+                             exact winner %  good pick %  points lost
+Oracle: SVM                           29.52        50.62         3.35
+Oracle: Logistic Regression           34.21        52.69         3.48
+Oracle: ANN                           31.86        47.45         3.60
+Oracle: Random Forest                 31.31        49.52         3.89
+Rule: best on average                 24.83        46.90         3.95
+Oracle: KNN                           28.97        44.55         4.61
+Oracle: Naive Bayes                   30.34        44.55         5.48
+Oracle: Decision Tree                 21.79        36.00         5.58
+Rule: random guess                    12.14        26.07         7.84
+
+Races won by less than 1 point: 47%
+Points lost by always using one algorithm:
+Random Forest           3.95
+ANN                     4.80
+Decision Tree           6.26
+SVM                     7.77
+Logistic Regression     9.16
+KNN                    10.28
+Naive Bayes            11.50
+
+Oracle (Logistic Regression) minus rule, with 95% range:
+  exact winner %  +9.38   (-0.16 to +19.26)
+  points lost     -0.47   (-2.39 to +1.03)
+
+Oracle confidence vs being right:
+  confidence 0% to 40%: right 28% (48 datasets)
+  confidence 40% to 60%: right 34% (56 datasets)
+  confidence 60% to 100%: right 42% (39 datasets)
+
+Saved the report table and 3 charts in results/
