@@ -76,6 +76,5 @@ The finished race table is included. To rebuild it, run `python 1_build_dataset.
 
 ## Credits
 
-Data: Penn Machine Learning Benchmarks (PMLB), Romano et al., 2021. Built with scikit-learn and Streamlit, with help from Claude (AI) for code and documentation.
-
+Data: Penn Machine Learning Benchmarks (PMLB), Romano et al., 2021. Built with scikit-learn and Streamlit, 
 **Team:** Zohaib Alam, Bakhtawar Ali , Zainab Noor ,  BS Artificial Intelligence
